@@ -4,6 +4,8 @@ https://github.com/ksrflexy/Flexy-Desktop
 TR  •  Tüm dosyaları çıkar. İstediğin klasörün içindeki START.txt dosyasını oku ve aynı klasördeki EXE'yi aç.
 EN  •  Extract all. Read START.txt in the chosen app folder, then open the EXE there.
 
+Connect     Yerel ağda dosya aktarımı             /  LAN file transfer
+API Studio  JSON ve HTTP istekleri                /  API request and response viewer
 Dock        Kısayol çubuğu ve masaüstü bileşeni    /  Shortcut dock + desktop widget
 Memory      RAM ve uygulama kapatma               /  RAM and graceful app closing
 Monitor     Sistem performansı                    /  Performance charts

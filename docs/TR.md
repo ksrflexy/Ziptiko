@@ -4,6 +4,8 @@
 
 ## Nereden başlamalı?
 
+- [Connect](Connect.txt) ile aynı özel ağdaki iki bilgisayar arasında dosya gönder. Alıcı davet oluşturup gönderene iletir. Gönderen dosyayı seçer ve daveti yapıştırır. Alıcı yalnızca beklediği dosyayı onaylamalıdır.
+- [API Studio](ApiStudio.txt) ile HTTPS ve yerel HTTP isteklerini dene. Yöntemi ve adresi seç, gerekirse JSON ve özel başlıkları ekle. Ctrl + Enter ile gönder. Sonuçta durum kodunu, süreyi ve yanıtı incele.
 - [Dock](Dock.txt) ile masaüstüne kısayol çubuğu ekle. Uygulamaları sürükle, sağ tıkla ve otomatik gizlemeyi aç. Saate tıklayarak sistem bileşenini göster veya gizle.
 - [Memory](Memory.txt) ile penceresi olan uygulamaları RAM kullanımına göre sırala. Önemli uygulamaları koru. Kapatma isteğinden önce çalışmalarını kaydet. Sonuç uygulamanın kararına bağlıdır.
 - [Monitor](Monitor.txt) ile CPU, RAM, GPU, disk ve ağ geçmişini izle. Desteklenmeyen sayaçlarda çizgi görürsün.

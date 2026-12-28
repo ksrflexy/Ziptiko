@@ -1,10 +1,10 @@
 # Flexy Desktop
 
-**Seven portable Windows utilities** &nbsp; · &nbsp; C# / WinForms &nbsp; · &nbsp; English + Türkçe
+**Nine portable Windows utilities** &nbsp; · &nbsp; C# / WinForms &nbsp; · &nbsp; English + Türkçe
 
-Pin your tools to a floating dock, see what is taking up disk space, and decide which apps to close. Each utility runs on its own. No account, installer or always-running suite service.
+Send a file to another PC on your LAN, inspect an API response or pin your daily tools to a floating dock. Each utility runs on its own. No account, installer or always-running suite service.
 
-### [Download all seven · Windows x64 ZIP](https://github.com/ksrflexy/Flexy-Desktop/raw/refs/heads/main/downloads/Flexy-Desktop-Windows-x64.zip) &nbsp; · &nbsp; [Türkçe rehber](docs/TR.md) &nbsp; · &nbsp; [SHA-256](downloads/SHA256SUMS.txt)
+### [Download all nine · Windows x64 ZIP](https://github.com/ksrflexy/Flexy-Desktop/raw/refs/heads/main/downloads/Flexy-Desktop-Windows-x64.zip) &nbsp; · &nbsp; [Türkçe rehber](docs/TR.md) &nbsp; · &nbsp; [SHA-256](downloads/SHA256SUMS.txt)
 
 **0.9.0 preview** · Windows 10/11 x64 with .NET Framework 4.8. Extract the full archive before launching. These preview binaries are unsigned. Keep Windows protections enabled. Hardware and desktop integration still need testing on physical Windows machines.
 
@@ -16,6 +16,8 @@ Pin your tools to a floating dock, see what is taking up disk space, and decide 
 
 | Windows app | What you can do | Download |
 | :-- | :-- | :-- |
+| [Connect](src/Connect.cs) | Send one file between two PCs using a temporary invitation, receiver approval and a streamed checksum. | [Connect.zip](https://github.com/ksrflexy/Flexy-Desktop/raw/refs/heads/main/downloads/FlexyConnect.zip) |
+| [API Studio](src/ApiStudio.cs) | Inspect JSON, headers, status and timing for HTTPS and local HTTP endpoints. | [API Studio.zip](https://github.com/ksrflexy/Flexy-Desktop/raw/refs/heads/main/downloads/FlexyApiStudio.zip) |
 | [Dock](src/Dock.cs) | Pin apps and folders, reorder with drag and drop, auto-hide the bar and move a clock with CPU and RAM readings. | [Dock.zip](https://github.com/ksrflexy/Flexy-Desktop/raw/refs/heads/main/downloads/FlexyDock.zip) |
 | [Memory](src/Memory.cs) | Rank visible apps by working set, protect favorites and ask an app to close normally. | [Memory.zip](https://github.com/ksrflexy/Flexy-Desktop/raw/refs/heads/main/downloads/FlexyMemory.zip) |
 | [Monitor](src/Monitor.cs) | Graph six performance signals and export up to 3,600 samples as CSV. | [Monitor.zip](https://github.com/ksrflexy/Flexy-Desktop/raw/refs/heads/main/downloads/FlexyMonitor.zip) |
@@ -23,6 +25,10 @@ Pin your tools to a floating dock, see what is taking up disk space, and decide 
 | [Audio](src/Audio.cs) | Mix sessions on the default output, save three presets and check the default mic for ten seconds. | [Audio.zip](https://github.com/ksrflexy/Flexy-Desktop/raw/refs/heads/main/downloads/FlexyAudio.zip) |
 | [Launcher](src/Launcher.cs) | Search Start menu shortcuts and documents in a selected folder. Press Alt + Space or use the alternate key in the title bar. | [Launcher.zip](https://github.com/ksrflexy/Flexy-Desktop/raw/refs/heads/main/downloads/FlexyLauncher.zip) |
 | [Cleaner](src/Cleaner.cs) | Review old temp files, hold or restore them, and compare potential duplicates by size and SHA-256. | [Cleaner.zip](https://github.com/ksrflexy/Flexy-Desktop/raw/refs/heads/main/downloads/FlexyCleaner.zip) |
+
+| [Connect guide](docs/Connect.txt) | [API Studio guide](docs/ApiStudio.txt) |
+| --- | --- |
+| ![Example file transfer](docs/Connect.png) | ![Example JSON request and response](docs/ApiStudio.png) |
 
 | Explore storage | Review memory |
 | --- | --- |
@@ -35,6 +41,9 @@ Pin your tools to a floating dock, see what is taking up disk space, and decide 
 3. Try **FlexySpace.exe** on your Downloads folder. The map shows logical sizes. Click a folder to explore it or double-click a large file to reveal it in Explorer.
 
 ### Data and limits
+
+- **Connect** accepts one file (up to 32 GiB) over private IPv4. The receiver listens only after creating an invitation. The invitation expires after three minutes or one connection. Share it privately. The sender verifies the receiver certificate against its fingerprint in the invitation. Sender identity is not authenticated. Check the file and source IP before accepting. A SHA-256 digest is checked before renaming the temporary file. No downloads open automatically.
+- **API Studio** supports GET, HEAD, POST, PUT, PATCH and DELETE. It disables redirects and automatic cookies. The body limit is 1 MiB in each direction. In-memory history keeps only the last 25 method, origin, status and timing summaries. The Bearer field clears on URL edits. Review custom headers before switching hosts. Changing theme or language clears the session.
 
 - **Memory** sends a normal window close request after confirmation. Save work first. A request can be declined by the app. Child processes, hidden services and many Windows apps are excluded. Free memory changes reflect the whole system.
 - **Cleaner** looks for nonempty .tmp and .log files older than seven days in the current user's temp directory. Hold moves selected files to a local review folder. Restore skips conflicts. Only explicit, confirmed deletion from **View held** frees space and is irreversible. Duplicate review is read-only. The scan stops at 100,000 files and limits the results list to roughly 5,000 entries.
@@ -52,7 +61,7 @@ dotnet build Flexy.csproj -c Release -p:ToolName=Dock
 ./build.ps1
 ```
 
-The script builds all seven tools, runs [checks](tests/Checks.cs) with temporary fixtures, and produces ZIP archives in `bin/`. NuGet supplies NAudio.Core and NAudio.Wasapi 2.2.1 for Audio. The manually packaged preview files under `downloads/` were cross-compiled with Mono against Microsoft .NET Framework 4.8 references. A local rebuild may differ byte-for-byte. See [verification notes](docs/TESTING.md).
+The script builds all nine tools, runs [checks](tests/Checks.cs) with temporary fixtures, and produces ZIP archives in `bin/`. NuGet supplies NAudio.Core and NAudio.Wasapi 2.2.1 for Audio. The manually packaged preview files under `downloads/` were cross-compiled with Mono against Microsoft .NET Framework 4.8 references. A local rebuild may differ byte-for-byte. See [verification notes](docs/TESTING.md).
 
 [Report a bug](https://github.com/ksrflexy/Flexy-Desktop/issues) with the tool name, Windows version and steps to reproduce. Please remove personal file paths and window titles from reports.
 

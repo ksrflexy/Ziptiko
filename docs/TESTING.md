@@ -4,9 +4,16 @@
 
 The same small console test entry point is compiled once per tool. Assertions on shared helpers run more than once. It tests size formatting, CSV escaping, scan limits, cancellation, folder rollups, matching by content, age and change checks, move / restore conflicts, restrictions on deletion, Turkish search normalization, volume parsing and bounded chart history. All file modifications use fresh temporary fixtures.
 
-The preview's x64 managed Windows assemblies were checked with Mono pedump. The console checks ran on Linux with Mono. Monitor, Space and Memory preview images were rendered under Mono with fixtures. No Windows hardware or performance claims follow from those checks.
+The preview's x64 managed Windows assemblies were checked with Mono pedump. The console checks ran on Linux with Mono. Connect, API Studio, Monitor, Space and Memory preview images were rendered under Mono with fixtures. No Windows hardware or performance claims follow from those checks.
+
+### Connect and API Studio
+
+Connect checks cover invitation parsing, local address ranges, file names, streaming, truncation, checksums, decline and no-overwrite behavior. API Studio checks cover endpoint policy, request headers, method-specific bodies, formatting, response limits and an in-memory HTTP response. On Windows the checks also run a TLS file transfer and a local HTTP server on loopback. These do not simulate network isolation or a Windows firewall between two physical computers.
 
 ## Manual Windows test plan
+
+- Try Connect on two machines on the same private network. Check the file before and after, decline another transfer, and cancel a large transfer before completion.
+- Send GET and POST requests to a local development endpoint. Verify response headers, cancellation and history. Edit the URL and check that the Bearer box is empty.
 
 - Start on a standard account at 100% and 150% scaling. Toggle the theme and language. Restart and check persistence.
 - Dock a known shortcut, reorder, hide, restore and quit from the tray. Check primary display resizing.
