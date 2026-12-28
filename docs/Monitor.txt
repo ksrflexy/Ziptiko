@@ -1,0 +1,14 @@
+﻿Flexy Monitor   /   0.9.0 Preview
+Windows 10/11 x64   •   .NET Framework 4.8   •   https://github.com/ksrflexy/Flexy-Desktop
+
+TR
+ZIP dosyasının tamamını ayrı bir klasöre çıkar. FlexyMonitor.exe dosyasını normal kullanıcı olarak çalıştır.
+Grafikler son 60 örneği gösterir. CSV son 3600 örneği tutar. Eksik donanım sayacı çizgi ile gösterilir. ACPI değeri işlemci çekirdeği sıcaklığı değildir. Sanal ağ kartları dahil olabilir.
+Yerel ayarlar: %LOCALAPPDATA%\FlexyDesktop\Monitor
+Bu bir ön sürümdür. Kod imzası yoktur. Güvenlik ayarlarını devre dışı bırakma.
+
+EN
+Extract the entire ZIP into its own folder. Run FlexyMonitor.exe as a standard user.
+The chart shows 60 samples. Export saves up to 3,600 samples. A dash means unavailable. ACPI thermal zone is not CPU core temperature. Network totals may include virtual adapters.
+Local settings: %LOCALAPPDATA%\FlexyDesktop\Monitor
+Unsigned preview build. Keep Windows security protections enabled.

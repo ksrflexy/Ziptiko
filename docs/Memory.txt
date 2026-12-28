@@ -1,0 +1,14 @@
+﻿Flexy Memory   /   0.9.0 Preview
+Windows 10/11 x64   •   .NET Framework 4.8   •   https://github.com/ksrflexy/Flexy-Desktop
+
+TR
+ZIP dosyasının tamamını ayrı bir klasöre çıkar. FlexyMemory.exe dosyasını normal kullanıcı olarak çalıştır.
+Bir uygulama seç, çalışmalarını kaydet, ardından kapatma isteğini onayla. Koruma listesi diske kaydedilir. İşlem sonlandırılmaz. Gizli arka plan hizmetleri ve sistem işlemleri hedeflenmez. Alt süreçlerin RAM kullanımı dahil değildir. RAM farkı tüm bilgisayara aittir.
+Yerel ayarlar: %LOCALAPPDATA%\FlexyDesktop\Memory
+Bu bir ön sürümdür. Kod imzası yoktur. Güvenlik ayarlarını devre dışı bırakma.
+
+EN
+Extract the entire ZIP into its own folder. Run FlexyMemory.exe as a standard user.
+Select a visible app, save work, then confirm the close request. Protection persists by path. No forced termination or service control. Working sets exclude child processes. The before/after change is system-wide.
+Local settings: %LOCALAPPDATA%\FlexyDesktop\Memory
+Unsigned preview build. Keep Windows security protections enabled.

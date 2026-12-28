@@ -1,0 +1,14 @@
+﻿Flexy Launcher   /   0.9.0 Preview
+Windows 10/11 x64   •   .NET Framework 4.8   •   https://github.com/ksrflexy/Flexy-Desktop
+
+TR
+ZIP dosyasının tamamını ayrı bir klasöre çıkar. FlexyLauncher.exe dosyasını normal kullanıcı olarak çalıştır.
+Alt + Space çalışmazsa başlıkta yazan kısayola bak. Alternatif Ctrl + Shift + Space. Esc küçültür. Başlat menüsü ve seçilen klasördeki belgeler aranır. Ctrl komutları veya kabuk betikleri çalıştırılmaz. Yalnızca tanıdığın kısayolları aç ve sabitle.
+Yerel ayarlar: %LOCALAPPDATA%\FlexyDesktop\Launcher
+Bu bir ön sürümdür. Kod imzası yoktur. Güvenlik ayarlarını devre dışı bırakma.
+
+EN
+Extract the entire ZIP into its own folder. Run FlexyLauncher.exe as a standard user.
+Use the shortcut displayed in the title bar. Alt + Space is tried first, then Ctrl + Shift + Space. Esc minimizes. Searches Start menu shortcuts and common documents in one optional folder. Only open or pin trusted shortcuts.
+Local settings: %LOCALAPPDATA%\FlexyDesktop\Launcher
+Unsigned preview build. Keep Windows security protections enabled.

@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <ToolName Condition="'$(ToolName)' == ''">Monitor</ToolName>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>Flexy$(ToolName)</AssemblyName>
+    <RootNamespace>Flexy</RootNamespace>
+    <ApplicationIcon>art/$(ToolName).ico</ApplicationIcon>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DefineConstants>$(DefineConstants);$(ToolName)</DefineConstants>
+    <StartupObject>Flexy.Core</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(RunChecks)' == 'true'">
+    <StartupObject>Flexy.Checks</StartupObject>
+    <AssemblyName>Check$(ToolName)</AssemblyName>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src/Base.cs;src/$(ToolName).cs" />
+    <Compile Include="src/Files.cs" Condition="'$(ToolName)' == 'Cleaner' Or '$(ToolName)' == 'Launcher' Or '$(ToolName)' == 'Space'" />
+    <Compile Include="src/Stats.cs" Condition="'$(ToolName)' == 'Memory' Or '$(ToolName)' == 'Monitor' Or '$(ToolName)' == 'Dock'" />
+    <Compile Include="tests/Checks.cs" Condition="'$(RunChecks)' == 'true'" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" Condition="'$(ToolName)' == 'Audio'" />
+    <PackageReference Include="NAudio.Core" Version="2.2.1" Condition="'$(ToolName)' == 'Audio'" />
+  </ItemGroup>
+</Project>

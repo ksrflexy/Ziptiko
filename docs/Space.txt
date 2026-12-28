@@ -1,0 +1,14 @@
+﻿Flexy Space   /   0.9.0 Preview
+Windows 10/11 x64   •   .NET Framework 4.8   •   https://github.com/ksrflexy/Flexy-Desktop
+
+TR
+ZIP dosyasının tamamını ayrı bir klasöre çıkar. FlexySpace.exe dosyasını normal kullanıcı olarak çalıştır.
+Klasör tara ile başla. Haritada klasörlere tıkla. Sağdaki liste ve CSV başlangıç konumunun en büyük 100 dosyasını gösterir. Çift tıklama dosyanın konumunu açar. Boyutlar mantıksal dosya boyutlarıdır. Erişilemeyen yollar atlanır.
+Yerel ayarlar: %LOCALAPPDATA%\FlexyDesktop\Space
+Bu bir ön sürümdür. Kod imzası yoktur. Güvenlik ayarlarını devre dışı bırakma.
+
+EN
+Extract the entire ZIP into its own folder. Run FlexySpace.exe as a standard user.
+Scan a local folder, click tiles to drill down and double-click to reveal files. CSV and the top 100 list cover the original root. Logical sizes may count hard links twice. Inaccessible files are skipped.
+Local settings: %LOCALAPPDATA%\FlexyDesktop\Space
+Unsigned preview build. Keep Windows security protections enabled.

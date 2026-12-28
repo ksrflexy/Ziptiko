@@ -1,0 +1,14 @@
+﻿Flexy Cleaner   /   0.9.0 Preview
+Windows 10/11 x64   •   .NET Framework 4.8   •   https://github.com/ksrflexy/Flexy-Desktop
+
+TR
+ZIP dosyasının tamamını ayrı bir klasöre çıkar. FlexyCleaner.exe dosyasını normal kullanıcı olarak çalıştır.
+Geçici tara, yedi günden eski .tmp ve .log dosyalarını listeler. Kullanılmadığından emin olduklarını seç. Bekletme dosyaları taşır, alan açmaz. Geri yükle, çakışma yoksa tüm bekletilenleri geri taşır. Bekletme alanı içindeki Kalıcı sil seçimi onaylanırsa geri alınamaz. Kopya bulucu salt okunur. Review klasörünü elle silme.
+Yerel ayarlar: %LOCALAPPDATA%\FlexyDesktop\Cleaner
+Bu bir ön sürümdür. Kod imzası yoktur. Güvenlik ayarlarını devre dışı bırakma.
+
+EN
+Extract the entire ZIP into its own folder. Run FlexyCleaner.exe as a standard user.
+Review .tmp and .log files older than seven days in user temp. Hold only files you know are unused. Holding moves files without freeing space. Restore returns all held files without overwriting conflicts. Permanent deletion from View held requires confirmation and is irreversible. Duplicate search is read-only. Do not remove the Review directory manually.
+Local settings: %LOCALAPPDATA%\FlexyDesktop\Cleaner
+Unsigned preview build. Keep Windows security protections enabled.

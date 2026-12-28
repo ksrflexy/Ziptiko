@@ -1,0 +1,17 @@
+FLEXY DESKTOP   /   Windows x64   /   0.9.0 preview
+https://github.com/ksrflexy/Flexy-Desktop
+
+TR  •  Tüm dosyaları çıkar. İstediğin klasörün içindeki START.txt dosyasını oku ve aynı klasördeki EXE'yi aç.
+EN  •  Extract all. Read START.txt in the chosen app folder, then open the EXE there.
+
+Dock        Kısayol çubuğu ve masaüstü bileşeni    /  Shortcut dock + desktop widget
+Memory      RAM ve uygulama kapatma               /  RAM and graceful app closing
+Monitor     Sistem performansı                    /  Performance charts
+Space       Disk alanı haritası                   /  Disk treemap
+Audio       Ses mikseri ve mikrofon testi         /  Sound mixer + microphone test
+Launcher    Hızlı arama                           /  App and document search
+Cleaner     Geçici dosyalar ve kopyalar           /  Temporary files and duplicates
+
+Windows 10/11 x64, .NET Framework 4.8. Normal kullanıcı / standard user. İmzasız ön sürüm / unsigned preview.
+Cleaner'da kalıcı silme geri alınamaz. Memory'de kapatmadan önce kaydet.
+Permanent deletion in Cleaner cannot be undone. Save your work before requesting close in Memory.

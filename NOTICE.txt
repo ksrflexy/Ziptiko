@@ -1,0 +1,4 @@
+Flexy Desktop • 0.9.0 preview
+Copyright (c) 2026 Batuhan Keser / ksrflexy
+Personal use of the Windows utilities is welcome. No warranty.
+Flexy Audio includes NAudio.Core and NAudio.Wasapi 2.2.1 under the MIT license. See NAudio-LICENSE.txt.
