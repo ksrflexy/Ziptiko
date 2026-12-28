@@ -22,7 +22,34 @@ class Preview
         Core.English = false;
         Core.Light = false;
         t = new Tool();
-#if Monitor
+#if Connect
+        var networks = Get<ComboBox>("adapter");
+        networks.Items.Add("192.168.1.42");
+        networks.SelectedIndex = 0;
+        Set("caption", "Aktarılıyor");
+        Set("detail", "Tasarım.zip    /    315 MB / 420 MB");
+        Set("fraction", 0.75);
+        Get<TextBox>("target").Text = "192.168.1.17:49152 / Örnek davet";
+        Get<Chip>("cancel").Enabled = true;
+        t.Status.Text = "Örnek aktarım   •   Gerçek bir bağlantı kurulmamıştır.";
+#elif ApiStudio
+        t.Show();
+        Application.DoEvents();
+        Get<TextBox>("url").Text = "http://localhost:5000/api/projects";
+        Get<ComboBox>("method").SelectedIndex = 1;
+        Get<TextBox>("body").Text =
+            Api.Pretty(@"{""project"":""Flexy Desktop"",""language"":""C#"",""platform"":""Windows""}");
+        Get<TextBox>("headers").Name = "skip";
+        Set("reply",
+            new Reply { Label = "201 Created",
+                        Text = Api.Pretty(
+                            @"{""id"":42,""project"":""Flexy " +
+                            @"Desktop"",""saved"":true,""tools"":[""Monitor"",""Connect"",""API Studio""]}"),
+                        Ms = 38, Bytes = 96 });
+        typeof(Tool).GetMethod("ShowOutput", flags).Invoke(t, new object[] { false });
+        t.Status.Text = "Örnek istek ve yanıt   •   Demo verileri";
+        Application.DoEvents();
+#elif Monitor
         double[] data = { 27, 61, 48, 44000000, 14300000, 840000 };
         Set("values", data);
         var a = Get<History[]>("graphs");
@@ -72,7 +99,7 @@ class Preview
             using (var g = Graphics.FromImage(img))
             {
                 g.Clear(t.BackColor);
-                foreach (Control c in t.Controls.Cast<Control>().Reverse())
+                foreach (Control c in t.Controls.Cast<Control>().Where(c => !c.Name.Equals("skip")).Reverse())
                 {
                     using (var temp = new Bitmap(c.Width, c.Height))
                     {

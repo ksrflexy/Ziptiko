@@ -1,0 +1,18 @@
+Flexy API Studio  /  Windows 10–11 x64 + .NET Framework 4.8
+
+TR
+Yöntemi seç, HTTPS veya yerel HTTP adresini gir. Gerekirse her satıra bir başlık ekle.
+Örnek: X-Client: Flexy
+POST, PUT veya PATCH için JSON gövdesini yaz. Bearer kutusuna sadece anahtarı gir. Adresi düzenlemek anahtarı temizler.
+Ctrl + Enter isteği gönderir. Sunucudaki verileri değiştirebilecek yöntemlerde onay gerekir.
+Geçmiş en fazla 25 kayıt içerir. Yöntem, sunucu adresi, saat, durum ve süre bellekte tutulur. Uygulama kapanınca silinir.
+Tema ve dil değişikliği uygulamayı yeniden açar. İsteklerini kaybetmemek için önce kendi özel çalışma alanına kopyala.
+Sınırlar: 25 saniye, 1 MiB istek gövdesi, 1 MiB yanıt. Yanıt içindeki özel verileri paylaşma.
+
+EN
+Choose a method and enter an HTTPS or loopback HTTP URL. Add optional headers, one Name: Value pair per line.
+Paste a JSON body where applicable. Supply only the raw token in the Bearer box. Editing the URL clears that field.
+Ctrl + Enter sends. Potentially state-changing methods require confirmation. Use only endpoints you are authorized to access.
+History keeps 25 summaries in memory with method, origin, time, status and duration. Closing or changing theme or language clears the session.
+Redirects are not followed. Requests time out after 25 seconds. JSON request body and decoded response are each limited to 1 MiB.
+Do not share sensitive response contents. Review custom headers before changing endpoints.

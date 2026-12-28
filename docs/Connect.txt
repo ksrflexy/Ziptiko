@@ -1,0 +1,18 @@
+Flexy Connect  /  Windows 10–11 x64 + .NET Framework 4.8
+
+TR
+1. Uygulamayı aynı özel ağdaki iki bilgisayarda aç. Alıcı ağ kartının IPv4 adresini seçip Davet oluştur'a tıklar.
+2. Daveti kopyala ve güvendiğin bir kanaldan gönderen kişiye ulaştır. Davet ilk bağlantıya kadar en fazla üç dakika geçerlidir.
+3. Gönderen bir dosya seçer, tam daveti sağ kutuya yapıştırır ve Gönder'e basar.
+4. Alıcı IP adresini, dosya adını ve boyutunu kontrol eder ve yeni bir konum seçer. Beklenmeyen dosyaları reddet.
+Aktarım tek dosya ve en fazla 32 GiB ile sınırlı. Yeni aktarım için yeni davet gerekir. Dosya uzantısı tanınmıyorsa .received eklenir.
+Özel IPv4 adresi gerekir. Ağ yalıtımı veya gelen bağlantı kısıtları aktarımı engelleyebilir. Güvenlik duvarını kapatma.
+
+EN
+Open on both PCs on the same trusted private network. The receiver chooses a LAN address and creates an invitation.
+Share the full invitation over a trusted channel. The sender picks a file, pastes the invitation, then selects Send.
+The receiver checks the peer IP, file name and size and selects a fresh destination. Reject unexpected requests.
+One file per invitation, up to 32 GiB. The first connection consumes the invitation. The wait expires in three minutes.
+A private IPv4 address is required. Network isolation or firewall restrictions can block inbound connections.
+The sender pins the receiver's temporary TLS certificate. Sender identity is not authenticated. Check the offer before accepting.
+Unknown file types are suggested with a .received suffix. No file is opened automatically. An interrupted app may leave a .partial file.

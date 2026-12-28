@@ -1,7 +1,7 @@
 # Windows x64, .NET SDK and .NET Framework 4.8 targeting pack
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
-$tools = 'Monitor','Memory','Dock','Space','Audio','Cleaner','Launcher'
+$tools = 'Monitor','Memory','Dock','Space','Audio','Cleaner','Launcher','Connect','ApiStudio'
 foreach ($tool in $tools) {
     foreach ($test in 'false','true') {
         $dest = Join-Path $PSScriptRoot "bin/$tool/$test"
